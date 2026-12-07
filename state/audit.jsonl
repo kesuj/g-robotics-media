@@ -639,3 +639,4 @@
 {"at": "2026-12-07T08:47:08.273209+00:00", "action": "research.collect", "new": 203, "feed_errors": []}
 {"at": "2026-12-07T11:32:57.868918+00:00", "action": "slot.empty", "note": "no approved Reel ready — slot skipped rather than posting filler"}
 {"at": "2026-12-07T20:14:42.990084+00:00", "action": "slot.empty", "note": "no approved Reel ready — slot skipped rather than posting filler"}
+{"at": "2026-12-07T23:58:56.101319+00:00", "action": "research.collect", "new": 196, "feed_errors": []}
