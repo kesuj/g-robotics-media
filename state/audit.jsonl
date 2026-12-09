@@ -656,3 +656,4 @@
 {"at": "2026-12-09T03:11:12.226834+00:00", "action": "analytics.error", "id": "news-20261027", "note": "TOKEN_EXPIRED_OR_INVALID: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."}
 {"at": "2026-12-09T03:11:12.369716+00:00", "action": "analytics.error", "id": "g20261027-02", "note": "TOKEN_EXPIRED_OR_INVALID: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."}
 {"at": "2026-12-09T03:11:12.369977+00:00", "action": "analytics.pull", "items": 0}
+{"at": "2026-12-09T11:51:12.882573+00:00", "action": "research.collect", "new": 235, "feed_errors": []}
