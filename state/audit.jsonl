@@ -652,3 +652,7 @@
 {"at": "2026-12-08T22:02:21.008132+00:00", "action": "research.collect", "new": 165, "feed_errors": ["Google News: Nepal robotics OR AI", "Hacker News front page"]}
 {"at": "2026-12-08T23:34:04.301764+00:00", "action": "slot.empty", "note": "no approved Reel ready — slot skipped rather than posting filler"}
 {"at": "2026-12-09T01:17:26.146132+00:00", "action": "slot.empty", "note": "no approved Reel ready — slot skipped rather than posting filler"}
+{"at": "2026-12-09T03:11:12.034147+00:00", "action": "analytics.error", "id": "g20261027-01", "note": "TOKEN_EXPIRED_OR_INVALID: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."}
+{"at": "2026-12-09T03:11:12.226834+00:00", "action": "analytics.error", "id": "news-20261027", "note": "TOKEN_EXPIRED_OR_INVALID: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."}
+{"at": "2026-12-09T03:11:12.369716+00:00", "action": "analytics.error", "id": "g20261027-02", "note": "TOKEN_EXPIRED_OR_INVALID: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."}
+{"at": "2026-12-09T03:11:12.369977+00:00", "action": "analytics.pull", "items": 0}
