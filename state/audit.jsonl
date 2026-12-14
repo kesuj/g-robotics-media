@@ -702,3 +702,7 @@
 {"at": "2026-12-14T02:07:56.002896+00:00", "action": "research.collect", "new": 76, "feed_errors": ["NASA news releases", "Google News: drone technology"]}
 {"at": "2026-12-14T03:47:03.730588+00:00", "action": "slot.empty", "note": "no approved Reel ready — slot skipped rather than posting filler"}
 {"at": "2026-12-14T05:39:32.440171+00:00", "action": "slot.empty", "note": "no approved Reel ready — slot skipped rather than posting filler"}
+{"at": "2026-12-14T07:21:44.029871+00:00", "action": "analytics.error", "id": "g20261027-01", "note": "TOKEN_EXPIRED_OR_INVALID: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."}
+{"at": "2026-12-14T07:21:44.162000+00:00", "action": "analytics.error", "id": "news-20261027", "note": "TOKEN_EXPIRED_OR_INVALID: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."}
+{"at": "2026-12-14T07:21:44.300595+00:00", "action": "analytics.error", "id": "g20261027-02", "note": "TOKEN_EXPIRED_OR_INVALID: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."}
+{"at": "2026-12-14T07:21:44.300750+00:00", "action": "analytics.pull", "items": 0}
