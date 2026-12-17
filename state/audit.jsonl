@@ -738,3 +738,4 @@
 {"at": "2026-12-17T06:22:26.864491+00:00", "action": "research.collect", "new": 208, "feed_errors": ["NASA news releases"]}
 {"at": "2026-12-17T08:26:38.312078+00:00", "action": "slot.empty", "note": "no approved Reel ready — slot skipped rather than posting filler"}
 {"at": "2026-12-17T13:48:57.986501+00:00", "action": "slot.empty", "note": "no approved Reel ready — slot skipped rather than posting filler"}
+{"at": "2026-12-17T16:50:49.316367+00:00", "action": "research.collect", "new": 63, "feed_errors": ["Google News: Nepal drone", "Google News: Nepal robotics OR AI", "Google News: humanoid robot", "Google News: drone technology", "Google News: Technology", "Google News: Nepal technology"]}
