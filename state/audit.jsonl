@@ -735,3 +735,4 @@
 {"at": "2026-12-16T23:44:04.149221+00:00", "action": "analytics.error", "id": "news-20261027", "note": "TOKEN_EXPIRED_OR_INVALID: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."}
 {"at": "2026-12-16T23:44:04.367329+00:00", "action": "analytics.error", "id": "g20261027-02", "note": "TOKEN_EXPIRED_OR_INVALID: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."}
 {"at": "2026-12-16T23:44:04.367593+00:00", "action": "analytics.pull", "items": 0}
+{"at": "2026-12-17T06:22:26.864491+00:00", "action": "research.collect", "new": 208, "feed_errors": ["NASA news releases"]}
