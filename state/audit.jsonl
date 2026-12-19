@@ -757,3 +757,4 @@
 {"at": "2026-12-18T21:33:26.310063+00:00", "action": "analytics.pull", "items": 0}
 {"at": "2026-12-19T05:36:39.092246+00:00", "action": "research.collect", "new": 126, "feed_errors": []}
 {"at": "2026-12-19T07:54:34.452512+00:00", "action": "slot.empty", "note": "no approved Reel ready — slot skipped rather than posting filler"}
+{"at": "2026-12-19T12:47:44.345137+00:00", "action": "slot.empty", "note": "no approved Reel ready — slot skipped rather than posting filler"}
