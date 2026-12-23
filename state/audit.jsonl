@@ -794,3 +794,4 @@
 {"at": "2026-12-22T22:43:15.284830+00:00", "action": "analytics.error", "id": "g20261027-02", "note": "TOKEN_EXPIRED_OR_INVALID: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."}
 {"at": "2026-12-22T22:43:15.285149+00:00", "action": "analytics.pull", "items": 0}
 {"at": "2026-12-23T06:24:30.921441+00:00", "action": "research.collect", "new": 221, "feed_errors": ["The Robot Report"]}
+{"at": "2026-12-23T08:47:02.449579+00:00", "action": "slot.empty", "note": "no approved Reel ready — slot skipped rather than posting filler"}
