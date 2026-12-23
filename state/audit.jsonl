@@ -799,3 +799,7 @@
 {"at": "2026-12-23T17:31:21.753046+00:00", "action": "research.collect", "new": 128, "feed_errors": ["The Robot Report"]}
 {"at": "2026-12-23T18:59:56.693712+00:00", "action": "slot.empty", "note": "no approved Reel ready — slot skipped rather than posting filler"}
 {"at": "2026-12-23T20:38:33.906672+00:00", "action": "slot.empty", "note": "no approved Reel ready — slot skipped rather than posting filler"}
+{"at": "2026-12-23T22:32:31.581023+00:00", "action": "analytics.error", "id": "g20261027-01", "note": "TOKEN_EXPIRED_OR_INVALID: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."}
+{"at": "2026-12-23T22:32:31.960492+00:00", "action": "analytics.error", "id": "news-20261027", "note": "TOKEN_EXPIRED_OR_INVALID: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."}
+{"at": "2026-12-23T22:32:32.343165+00:00", "action": "analytics.error", "id": "g20261027-02", "note": "TOKEN_EXPIRED_OR_INVALID: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."}
+{"at": "2026-12-23T22:32:32.343498+00:00", "action": "analytics.pull", "items": 0}
