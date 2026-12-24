@@ -804,3 +804,4 @@
 {"at": "2026-12-23T22:32:32.343165+00:00", "action": "analytics.error", "id": "g20261027-02", "note": "TOKEN_EXPIRED_OR_INVALID: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."}
 {"at": "2026-12-23T22:32:32.343498+00:00", "action": "analytics.pull", "items": 0}
 {"at": "2026-12-24T06:34:20.711760+00:00", "action": "research.collect", "new": 179, "feed_errors": ["The Robot Report", "Google News: drone technology"]}
+{"at": "2026-12-24T08:51:48.557601+00:00", "action": "slot.empty", "note": "no approved Reel ready — slot skipped rather than posting filler"}
