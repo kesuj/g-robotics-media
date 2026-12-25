@@ -813,3 +813,4 @@
 {"at": "2026-12-24T22:27:48.159917+00:00", "action": "analytics.error", "id": "news-20261027", "note": "TOKEN_EXPIRED_OR_INVALID: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."}
 {"at": "2026-12-24T22:27:48.403397+00:00", "action": "analytics.error", "id": "g20261027-02", "note": "TOKEN_EXPIRED_OR_INVALID: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."}
 {"at": "2026-12-24T22:27:48.403635+00:00", "action": "analytics.pull", "items": 0}
+{"at": "2026-12-25T06:43:54.352042+00:00", "action": "research.collect", "new": 185, "feed_errors": ["The Robot Report"]}
