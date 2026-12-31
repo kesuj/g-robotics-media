@@ -877,3 +877,7 @@
 {"at": "2026-12-31T18:01:52.248684+00:00", "action": "research.collect", "new": 43, "feed_errors": ["Google News: Nepal robotics OR AI", "Google News: drone technology", "Google News: Technology", "Google News: Nepal technology"]}
 {"at": "2026-12-31T19:51:37.696253+00:00", "action": "slot.empty", "note": "no approved Reel ready — slot skipped rather than posting filler"}
 {"at": "2026-12-31T21:22:08.961531+00:00", "action": "slot.empty", "note": "no approved Reel ready — slot skipped rather than posting filler"}
+{"at": "2026-12-31T23:07:25.771920+00:00", "action": "analytics.error", "id": "g20261027-01", "note": "TOKEN_EXPIRED_OR_INVALID: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."}
+{"at": "2026-12-31T23:07:26.065253+00:00", "action": "analytics.error", "id": "news-20261027", "note": "TOKEN_EXPIRED_OR_INVALID: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."}
+{"at": "2026-12-31T23:07:26.365511+00:00", "action": "analytics.error", "id": "g20261027-02", "note": "TOKEN_EXPIRED_OR_INVALID: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."}
+{"at": "2026-12-31T23:07:26.365809+00:00", "action": "analytics.pull", "items": 0}
