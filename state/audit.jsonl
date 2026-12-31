@@ -874,3 +874,4 @@
 {"at": "2026-12-31T07:03:37.220418+00:00", "action": "research.collect", "new": 208, "feed_errors": []}
 {"at": "2026-12-31T09:25:43.777114+00:00", "action": "slot.empty", "note": "no approved Reel ready — slot skipped rather than posting filler"}
 {"at": "2026-12-31T14:54:56.321706+00:00", "action": "slot.empty", "note": "no approved Reel ready — slot skipped rather than posting filler"}
+{"at": "2026-12-31T18:01:52.248684+00:00", "action": "research.collect", "new": 43, "feed_errors": ["Google News: Nepal robotics OR AI", "Google News: drone technology", "Google News: Technology", "Google News: Nepal technology"]}
