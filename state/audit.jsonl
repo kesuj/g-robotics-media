@@ -887,3 +887,7 @@
 {"at": "2027-01-01T18:26:37.127712+00:00", "action": "research.collect", "new": 72, "feed_errors": []}
 {"at": "2027-01-01T19:52:52.404170+00:00", "action": "slot.empty", "note": "no approved Reel ready — slot skipped rather than posting filler"}
 {"at": "2027-01-01T21:40:41.820779+00:00", "action": "slot.empty", "note": "no approved Reel ready — slot skipped rather than posting filler"}
+{"at": "2027-01-01T23:13:54.473322+00:00", "action": "analytics.error", "id": "g20261027-01", "note": "TOKEN_EXPIRED_OR_INVALID: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."}
+{"at": "2027-01-01T23:13:54.855070+00:00", "action": "analytics.error", "id": "news-20261027", "note": "TOKEN_EXPIRED_OR_INVALID: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."}
+{"at": "2027-01-01T23:13:55.232480+00:00", "action": "analytics.error", "id": "g20261027-02", "note": "TOKEN_EXPIRED_OR_INVALID: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."}
+{"at": "2027-01-01T23:13:55.232828+00:00", "action": "analytics.pull", "items": 0}
